@@ -103,6 +103,29 @@ Customer-Review-Analytics-GenAI/
 4. Add your own Gemini API key to Colab Secrets under `GEMINI_API_KEY` and enable notebook access. Never commit the key to GitHub. Gemini calls may incur usage charges and send supplied review information to an external API.
 5. Run the notebook cells in order. Run Milestone 3 to train the model and launch the Gradio assistant. No permanent hosted deployment is provided.
 
+## Application Demonstration
+
+The GenAI-powered review assistant provides an interactive
+Gradio interface for sentiment prediction, urgency scoring,
+theme extraction, and AI-generated customer support drafts
+for human review.
+
+### Review Assistant Interface
+<img width="1611" height="537" alt="Screenshot 2026-08-31 150719" src="https://github.com/user-attachments/assets/6e2717b1-2d84-4425-9093-6b74ab598e29" />
+
+
+### Positive Review Analysis
+<img width="1288" height="480" alt="Screenshot 2026-08-31 152002" src="https://github.com/user-attachments/assets/41e64e20-c24f-4771-b045-b22f018fd620" />
+
+
+### Neutral Review Analysis
+<img width="1278" height="511" alt="Screenshot 2026-08-31 151854" src="https://github.com/user-attachments/assets/28055bd9-8145-4e38-8124-3feeb2e61ee2" />
+
+
+### Negative Review Analysis
+<img width="1296" height="527" alt="Screenshot 2026-08-31 152112" src="https://github.com/user-attachments/assets/bba8dcaf-632d-4ce7-a84a-46f4366b8f67" />
+
+
 ## Limitations
 
 - Milestone 1 uses text-based VADER sentiment, whereas Milestone 2 uses rating-based segments and Milestone 3 predicts rating-derived labels. Their results are not directly interchangeable.
