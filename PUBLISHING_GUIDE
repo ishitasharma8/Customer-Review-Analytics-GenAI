@@ -1,0 +1,34 @@
+## Repository settings
+Name: Customer-Review-Analytics-GenAI
+
+Description: NLP and GenAI customer review analysis using sentiment classification, urgency scoring, segment comparison and a Gradio support-response assistant.
+
+Topics: python, nlp, sentiment-analysis, customer-analytics, text-mining, machine-learning, generative-ai, gemini-api, gradio, scikit-learn, sqlite, data-analysis
+
+## Publishing steps
+
+1. Create a GitHub repository with the name and description above. Choose Public only after verifying that the course/provider allows publication of your notebooks and outputs. Do not add a license unless you intend to grant reuse rights and are authorized to do so. Leave initialization options unchecked if uploading the supplied files.
+2. Download the original three notebooks from Colab: File > Download > Download .ipynb. Rename them as specified in README.md.
+3. Review the notebook source, outputs and metadata for API keys, customer data, training materials, local identifiers and temporary Gradio links. Remove unauthorized content before publishing. Retain safe aggregate charts and results. Colab Secrets should hold your API key, never notebook cells.
+4. Upload README.md, requirements.txt and .gitignore to the repository root. If uploading via GitHub's web interface, select Add file > Upload files. To create .gitignore manually, use Add file > Create new file and enter its exact name. Commit directly to main for a new personal repository.
+5. Create the notebooks folder by creating a file with path notebooks/01_review_insights.ipynb via a local folder upload, or upload the three notebooks together inside a local notebooks folder. Alternatively use Git commands from a local checkout.
+6. Add topics in the repository About settings. Verify that all three notebooks render and that no database, secrets, generated model files or submission PDFs have been uploaded.
+7. Test each notebook in a fresh Colab runtime with your authorized database and key. The supplied PDFs show a google-auth dependency conflict warning after installing google-genai; successful outputs were also recorded, but a clean runtime test is still necessary.
+
+## Suggested commits
+
+| File | Commit message | Extended description |
+| --- | --- | --- |
+| README.md | Add project documentation and analytical findings | Document all three milestones, dataset schema, methods, reported results, execution steps and limitations. |
+| requirements.txt | Add Python project dependencies | List external packages required for NLP, analytics, machine learning, Gemini integration and the Gradio interface. |
+| .gitignore | Configure Git ignore rules | Exclude local secrets, databases, raw datasets, caches and generated model artifacts from version control. |
+| 01_review_insights.ipynb | Add customer review insight analysis | Include data validation, VADER sentiment analysis, TF-IDF keywords, NMF themes, serious-issue signals and GenAI summaries. |
+| 02_segment_comparison.ipynb | Add customer segment comparison and prioritization | Compare rating-based segments using urgency scores, review length, keyword frequencies, cosine similarity and visualizations. |
+| 03_genai_review_assistant.ipynb | Add GenAI-powered review assistant | Include sentiment classifier training and evaluation, urgency and theme extraction, Gemini response drafting and Gradio interface. |
+
+## Notes
+
+- The project consists of three Jupyter notebooks developed using Google Colab, with each notebook representing a separate milestone of the complete customer review analytics workflow.
+- No license, author section or Colab share link is included by design.
+- The dependency list covers substantive external packages visible in the PDFs; the first notebook also installs openai, but no OpenAI usage is evidenced in the shown workflow. If the original notebook contains OpenAI calls, add openai to requirements. SQLite, pickle, re, os, json and other standard-library modules do not require pip installation. Colab-specific modules are supplied by Colab.
+- A .gitignore does not prevent manual uploads or remove previously tracked secrets. Inspect the final repository contents yourself.
