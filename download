@@ -1,0 +1,31 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Private datasets and databases
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+/data/
+
+# Generated model artifacts (recreated by Milestone 3)
+*.pkl
+*.pickle
+*.joblib
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
